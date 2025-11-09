@@ -1,0 +1,24 @@
+[
+  {
+    "id": "irdai_free_look",
+    "text": "IRDAI mandates a free-look period of at least 15 days for policyholders to review and cancel the policy.",
+    "tags": [
+      "regulatory",
+      "policyholder_protection"
+    ]
+  },
+  {
+    "id": "irdai_grievance",
+    "text": "Every insurer must provide grievance redressal details and access to the Insurance Ombudsman.",
+    "tags": [
+      "regulatory"
+    ]
+  },
+  {
+    "id": "jurisdiction_india",
+    "text": "Standard Indian insurance contracts should prefer Indian governing law and jurisdiction of Indian courts or seat of arbitration in India.",
+    "tags": [
+      "best_practice"
+    ]
+  }
+]

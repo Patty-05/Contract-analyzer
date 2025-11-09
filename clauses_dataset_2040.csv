@@ -1,0 +1,2041 @@
+clause,label
+"Insured: ABC Ltd.. Business Type: Retail. Annual Revenue: ₹2,500,000. Employees: 45.",Declarations
+"Insured: Global Tech. Business Type: Insurance. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2021-3293. Policy Period: 17/06/2025 to 14/12/2025.,Declarations
+"Insured: ABC Ltd.. Business Type: Software Development. Annual Revenue: ₹2,500,000. Employees: 100.",Declarations
+Named Insured: Anita Patel. Policy Number: IN-2020-9996. Policy Period: 26/03/2025 to 26/12/2025.,Declarations
+Named Insured: John Doe. Policy Number: IN-2020-7034. Policy Period: 21/07/2025 to 7/12/2025.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2020-4489. Policy Period: 4/04/2025 to 15/12/2025.,Declarations
+Policyholder: Anita Patel. Vehicle: 2023 Maruti Swift. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2023-1159. Policy Period: 15/04/2025 to 9/12/2025.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2022-7517. Policy Period: 19/02/2025 to 22/12/2025.,Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2021-1336. Policy Period: 23/05/2025 to 5/12/2025.,Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2022-2022. Policy Period: 13/04/2025 to 2/12/2025.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Sita Sharma. Vehicle: 2022 Honda Civic. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2022 Honda Civic. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: John Doe. Vehicle: 2022 Honda Civic. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Sita Sharma. Vehicle: 2022 Honda Civic. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Sita Sharma. Vehicle: 2023 Maruti Swift. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2022 Honda Civic. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Software Development. Annual Revenue: ₹5,000,000. Employees: 45.",Declarations
+Named Insured: John Doe. Policy Number: IN-2025-5852. Policy Period: 18/02/2025 to 14/12/2025.,Declarations
+Policyholder: Anita Patel. Vehicle: 2022 Honda Civic. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2024-9358. Policy Period: 22/05/2025 to 18/12/2025.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2022 Honda Civic. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Retail. Annual Revenue: ₹10,000,000. Employees: 250.",Declarations
+"Insured: Global Tech. Business Type: Retail. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+"Insured: ABC Ltd.. Business Type: Manufacturing. Annual Revenue: ₹10,000,000. Employees: 250.",Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2023 Maruti Swift. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2023 Maruti Swift. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2021-9890. Policy Period: 16/04/2025 to 3/12/2025.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2023-9013. Policy Period: 4/03/2025 to 26/12/2025.,Declarations
+"Insured: Sunrise Industries. Business Type: Retail. Annual Revenue: ₹5,000,000. Employees: 250.",Declarations
+"Insured: Global Tech. Business Type: Insurance. Annual Revenue: ₹10,000,000. Employees: 250.",Declarations
+"Insured: Sunrise Industries. Business Type: Retail. Annual Revenue: ₹5,000,000. Employees: 250.",Declarations
+Policyholder: John Doe. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2023-6661. Policy Period: 12/02/2025 to 12/12/2025.,Declarations
+"Insured: ABC Ltd.. Business Type: Software Development. Annual Revenue: ₹10,000,000. Employees: 45.",Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2019 Toyota Corolla. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2023-3287. Policy Period: 11/07/2025 to 27/12/2025.,Declarations
+"Insured: XYZ Corp.. Business Type: Manufacturing. Annual Revenue: ₹5,000,000. Employees: 45.",Declarations
+"Insured: ABC Ltd.. Business Type: Manufacturing. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2023-7455. Policy Period: 20/01/2025 to 23/12/2025.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2020-5080. Policy Period: 14/07/2025 to 8/12/2025.,Declarations
+Policyholder: Sita Sharma. Vehicle: 2023 Maruti Swift. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+"Insured: XYZ Corp.. Business Type: Software Development. Annual Revenue: ₹5,000,000. Employees: 45.",Declarations
+"Insured: Sunrise Industries. Business Type: Insurance. Annual Revenue: ₹5,000,000. Employees: 100.",Declarations
+Policyholder: Anita Patel. Vehicle: 2023 Maruti Swift. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2022 Honda Civic. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2022 Honda Civic. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2024-7001. Policy Period: 26/05/2025 to 6/12/2025.,Declarations
+Policyholder: John Doe. Vehicle: 2023 Maruti Swift. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2020-3364. Policy Period: 12/02/2025 to 16/12/2025.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2019 Toyota Corolla. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2025-8002. Policy Period: 25/06/2025 to 22/12/2025.,Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2022-7527. Policy Period: 7/09/2025 to 24/12/2025.,Declarations
+Policyholder: Anita Patel. Vehicle: 2022 Honda Civic. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2024-6299. Policy Period: 4/07/2025 to 19/12/2025.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2019 Toyota Corolla. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Software Development. Annual Revenue: ₹5,000,000. Employees: 250.",Declarations
+"Insured: Global Tech. Business Type: Insurance. Annual Revenue: ₹5,000,000. Employees: 45.",Declarations
+"Insured: Sunrise Industries. Business Type: Software Development. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+Named Insured: John Doe. Policy Number: IN-2024-6470. Policy Period: 27/04/2025 to 24/12/2025.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2022 Honda Civic. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2024-4457. Policy Period: 23/07/2025 to 14/12/2025.,Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2024-3914. Policy Period: 14/02/2025 to 7/12/2025.,Declarations
+Named Insured: John Doe. Policy Number: IN-2023-1970. Policy Period: 21/03/2025 to 24/12/2025.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2020-5738. Policy Period: 20/08/2025 to 25/12/2025.,Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Insurance. Annual Revenue: ₹10,000,000. Employees: 250.",Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Insurance. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+"Insured: XYZ Corp.. Business Type: Retail. Annual Revenue: ₹2,500,000. Employees: 45.",Declarations
+Named Insured: Anita Patel. Policy Number: IN-2022-3443. Policy Period: 10/02/2025 to 21/12/2025.,Declarations
+Named Insured: John Doe. Policy Number: IN-2020-9282. Policy Period: 4/01/2025 to 8/12/2025.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2021-1112. Policy Period: 1/09/2025 to 17/12/2025.,Declarations
+Policyholder: John Doe. Vehicle: 2019 Toyota Corolla. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+"Insured: Sunrise Industries. Business Type: Insurance. Annual Revenue: ₹10,000,000. Employees: 45.",Declarations
+"Insured: ABC Ltd.. Business Type: Insurance. Annual Revenue: ₹10,000,000. Employees: 45.",Declarations
+Named Insured: Anita Patel. Policy Number: IN-2022-4009. Policy Period: 4/03/2025 to 8/12/2025.,Declarations
+Policyholder: Anita Patel. Vehicle: 2023 Maruti Swift. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+"Insured: XYZ Corp.. Business Type: Software Development. Annual Revenue: ₹10,000,000. Employees: 250.",Declarations
+Policyholder: John Doe. Vehicle: 2022 Honda Civic. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+"Insured: XYZ Corp.. Business Type: Retail. Annual Revenue: ₹5,000,000. Employees: 250.",Declarations
+Policyholder: Anita Patel. Vehicle: 2023 Maruti Swift. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+"Insured: Sunrise Industries. Business Type: Retail. Annual Revenue: ₹5,000,000. Employees: 100.",Declarations
+"Insured: XYZ Corp.. Business Type: Software Development. Annual Revenue: ₹10,000,000. Employees: 250.",Declarations
+Named Insured: John Doe. Policy Number: IN-2020-5434. Policy Period: 6/09/2025 to 24/12/2025.,Declarations
+"Insured: XYZ Corp.. Business Type: Retail. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2021-2688. Policy Period: 25/09/2025 to 11/12/2025.,Declarations
+Named Insured: John Doe. Policy Number: IN-2020-7298. Policy Period: 14/03/2025 to 2/12/2025.,Declarations
+Named Insured: John Doe. Policy Number: IN-2020-8870. Policy Period: 17/09/2025 to 9/12/2025.,Declarations
+"Insured: Global Tech. Business Type: Software Development. Annual Revenue: ₹2,500,000. Employees: 250.",Declarations
+"Insured: Global Tech. Business Type: Manufacturing. Annual Revenue: ₹5,000,000. Employees: 250.",Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2025-9314. Policy Period: 12/06/2025 to 28/12/2025.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2024-8730. Policy Period: 23/06/2025 to 14/12/2025.,Declarations
+Policyholder: John Doe. Vehicle: 2022 Honda Civic. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: John Doe. Vehicle: 2022 Honda Civic. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Sita Sharma. Vehicle: 2022 Honda Civic. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: John Doe. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2024-7031. Policy Period: 24/05/2025 to 28/12/2025.,Declarations
+"Insured: ABC Ltd.. Business Type: Retail. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+Policyholder: John Doe. Vehicle: 2022 Honda Civic. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2022 Honda Civic. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: John Doe. Vehicle: 2022 Honda Civic. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2020-1808. Policy Period: 12/03/2025 to 3/12/2025.,Declarations
+"Insured: ABC Ltd.. Business Type: Insurance. Annual Revenue: ₹2,500,000. Employees: 45.",Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Manufacturing. Annual Revenue: ₹2,500,000. Employees: 100.",Declarations
+"Insured: ABC Ltd.. Business Type: Retail. Annual Revenue: ₹10,000,000. Employees: 250.",Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2022 Honda Civic. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: John Doe. Policy Number: IN-2025-1649. Policy Period: 25/05/2025 to 1/12/2025.,Declarations
+"Insured: ABC Ltd.. Business Type: Insurance. Annual Revenue: ₹10,000,000. Employees: 45.",Declarations
+Policyholder: Sita Sharma. Vehicle: 2023 Maruti Swift. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: John Doe. Policy Number: IN-2023-7194. Policy Period: 27/04/2025 to 10/12/2025.,Declarations
+"Insured: Sunrise Industries. Business Type: Insurance. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+"Insured: Sunrise Industries. Business Type: Insurance. Annual Revenue: ₹2,500,000. Employees: 250.",Declarations
+Policyholder: Sita Sharma. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+"Insured: Sunrise Industries. Business Type: Retail. Annual Revenue: ₹2,500,000. Employees: 45.",Declarations
+"Insured: XYZ Corp.. Business Type: Software Development. Annual Revenue: ₹10,000,000. Employees: 250.",Declarations
+"Insured: Global Tech. Business Type: Manufacturing. Annual Revenue: ₹2,500,000. Employees: 250.",Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2021-7603. Policy Period: 6/09/2025 to 27/12/2025.,Declarations
+Policyholder: John Doe. Vehicle: 2023 Maruti Swift. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2021-3163. Policy Period: 19/01/2025 to 14/12/2025.,Declarations
+"Insured: Global Tech. Business Type: Manufacturing. Annual Revenue: ₹10,000,000. Employees: 45.",Declarations
+Named Insured: Anita Patel. Policy Number: IN-2023-8319. Policy Period: 25/05/2025 to 3/12/2025.,Declarations
+"Insured: XYZ Corp.. Business Type: Software Development. Annual Revenue: ₹2,500,000. Employees: 250.",Declarations
+"Insured: Global Tech. Business Type: Manufacturing. Annual Revenue: ₹5,000,000. Employees: 250.",Declarations
+Policyholder: Anita Patel. Vehicle: 2023 Maruti Swift. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: John Doe. Policy Number: IN-2024-1173. Policy Period: 17/02/2025 to 3/12/2025.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2019 Toyota Corolla. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Manufacturing. Annual Revenue: ₹2,500,000. Employees: 100.",Declarations
+"Insured: Global Tech. Business Type: Retail. Annual Revenue: ₹2,500,000. Employees: 250.",Declarations
+"Insured: ABC Ltd.. Business Type: Retail. Annual Revenue: ₹2,500,000. Employees: 100.",Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2023 Maruti Swift. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Software Development. Annual Revenue: ₹10,000,000. Employees: 45.",Declarations
+Named Insured: John Doe. Policy Number: IN-2024-3082. Policy Period: 12/01/2025 to 7/12/2025.,Declarations
+Policyholder: Anita Patel. Vehicle: 2022 Honda Civic. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+"Insured: ABC Ltd.. Business Type: Insurance. Annual Revenue: ₹2,500,000. Employees: 45.",Declarations
+Policyholder: Anita Patel. Vehicle: 2019 Toyota Corolla. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+"Insured: Global Tech. Business Type: Retail. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+Named Insured: Anita Patel. Policy Number: IN-2023-5779. Policy Period: 24/02/2025 to 22/12/2025.,Declarations
+"Insured: Global Tech. Business Type: Manufacturing. Annual Revenue: ₹5,000,000. Employees: 250.",Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2021-8826. Policy Period: 3/03/2025 to 10/12/2025.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2022-7403. Policy Period: 15/01/2025 to 4/12/2025.,Declarations
+"Insured: XYZ Corp.. Business Type: Software Development. Annual Revenue: ₹2,500,000. Employees: 45.",Declarations
+"Insured: Sunrise Industries. Business Type: Manufacturing. Annual Revenue: ₹10,000,000. Employees: 45.",Declarations
+Policyholder: Sita Sharma. Vehicle: 2023 Maruti Swift. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+Policyholder: Anita Patel. Vehicle: 2023 Maruti Swift. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2023-6729. Policy Period: 26/09/2025 to 1/12/2025.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2022-7481. Policy Period: 22/06/2025 to 10/12/2025.,Declarations
+"Insured: Global Tech. Business Type: Software Development. Annual Revenue: ₹2,500,000. Employees: 45.",Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2025-2190. Policy Period: 19/01/2025 to 7/12/2025.,Declarations
+Named Insured: Anita Patel. Policy Number: IN-2020-6241. Policy Period: 23/05/2025 to 21/12/2025.,Declarations
+"Insured: ABC Ltd.. Business Type: Retail. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+"Insured: Global Tech. Business Type: Software Development. Annual Revenue: ₹10,000,000. Employees: 100.",Declarations
+Named Insured: Anita Patel. Policy Number: IN-2022-8545. Policy Period: 8/04/2025 to 6/12/2025.,Declarations
+Policyholder: Ramesh Kumar. Vehicle: 2019 Toyota Corolla. VIN: 2HGCM82633A004352. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Sita Sharma. Policy Number: IN-2021-8930. Policy Period: 21/08/2025 to 13/12/2025.,Declarations
+"Insured: ABC Ltd.. Business Type: Retail. Annual Revenue: ₹5,000,000. Employees: 250.",Declarations
+"Insured: Global Tech. Business Type: Manufacturing. Annual Revenue: ₹10,000,000. Employees: 45.",Declarations
+Policyholder: John Doe. Vehicle: 2023 Maruti Swift. VIN: 3VWFE21C04M000001. Coverage: Comprehensive and Collision.,Declarations
+Named Insured: Ramesh Kumar. Policy Number: IN-2021-4153. Policy Period: 26/07/2025 to 4/12/2025.,Declarations
+Policyholder: Sita Sharma. Vehicle: 2023 Maruti Swift. VIN: 1HGBH41JXMN109186. Coverage: Comprehensive and Collision.,Declarations
+"The total annual premium is ₹839503, payable in annual installments of ₹27227.",Premium & Payment Terms
+"The total annual premium is ₹231838, payable in quarterly installments of ₹22682.",Premium & Payment Terms
+"Premium: ₹709280 annually, with option for monthly payments of ₹3927.",Premium & Payment Terms
+"Premium: ₹649171 annually, with option for monthly payments of ₹4464.",Premium & Payment Terms
+Non-payment of premium within 42 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹145954 annually, with option for monthly payments of ₹2067.",Premium & Payment Terms
+Non-payment of premium within 33 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹471247, payable in annual installments of ₹22508.",Premium & Payment Terms
+"Premium: ₹96246 annually, with option for monthly payments of ₹3229.",Premium & Payment Terms
+"Premium: ₹479999 annually, with option for monthly payments of ₹4205.",Premium & Payment Terms
+"Premium: ₹740597 annually, with option for monthly payments of ₹1532.",Premium & Payment Terms
+Non-payment of premium within 87 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 88 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 18 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹521208, payable in annual installments of ₹39966.",Premium & Payment Terms
+"The total annual premium is ₹335636, payable in quarterly installments of ₹28472.",Premium & Payment Terms
+"Premium: ₹320909 annually, with option for monthly payments of ₹2123.",Premium & Payment Terms
+"Premium: ₹365444 annually, with option for monthly payments of ₹2874.",Premium & Payment Terms
+Non-payment of premium within 13 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 22 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹134604, payable in monthly installments of ₹1839.",Premium & Payment Terms
+Non-payment of premium within 56 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 69 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 86 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹816429, payable in quarterly installments of ₹28762.",Premium & Payment Terms
+"The total annual premium is ₹108899, payable in monthly installments of ₹43397.",Premium & Payment Terms
+"The total annual premium is ₹781619, payable in monthly installments of ₹3292.",Premium & Payment Terms
+Non-payment of premium within 58 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹950271, payable in quarterly installments of ₹13055.",Premium & Payment Terms
+"Premium: ₹375797 annually, with option for monthly payments of ₹569.",Premium & Payment Terms
+Non-payment of premium within 36 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 18 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹911405, payable in annual installments of ₹45219.",Premium & Payment Terms
+"Premium: ₹192239 annually, with option for monthly payments of ₹3353.",Premium & Payment Terms
+"The total annual premium is ₹213410, payable in annual installments of ₹11096.",Premium & Payment Terms
+Non-payment of premium within 38 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 33 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 72 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹100138 annually, with option for monthly payments of ₹1967.",Premium & Payment Terms
+Non-payment of premium within 85 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 78 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹269249, payable in quarterly installments of ₹11050.",Premium & Payment Terms
+"Premium: ₹601031 annually, with option for monthly payments of ₹3983.",Premium & Payment Terms
+"The total annual premium is ₹450357, payable in monthly installments of ₹27049.",Premium & Payment Terms
+Non-payment of premium within 26 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 63 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹460243 annually, with option for monthly payments of ₹3029.",Premium & Payment Terms
+"Premium: ₹738553 annually, with option for monthly payments of ₹658.",Premium & Payment Terms
+"The total annual premium is ₹194304, payable in monthly installments of ₹45186.",Premium & Payment Terms
+Non-payment of premium within 31 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹570343 annually, with option for monthly payments of ₹4754.",Premium & Payment Terms
+"Premium: ₹57614 annually, with option for monthly payments of ₹2364.",Premium & Payment Terms
+"The total annual premium is ₹259555, payable in monthly installments of ₹43140.",Premium & Payment Terms
+"Premium: ₹108918 annually, with option for monthly payments of ₹4249.",Premium & Payment Terms
+Non-payment of premium within 63 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹350861 annually, with option for monthly payments of ₹4892.",Premium & Payment Terms
+"The total annual premium is ₹699585, payable in annual installments of ₹4839.",Premium & Payment Terms
+"Premium: ₹566829 annually, with option for monthly payments of ₹1458.",Premium & Payment Terms
+Non-payment of premium within 55 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 70 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹409777, payable in annual installments of ₹14786.",Premium & Payment Terms
+Non-payment of premium within 31 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹219240, payable in monthly installments of ₹43282.",Premium & Payment Terms
+Non-payment of premium within 29 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹587163 annually, with option for monthly payments of ₹1674.",Premium & Payment Terms
+"Premium: ₹280776 annually, with option for monthly payments of ₹4860.",Premium & Payment Terms
+"The total annual premium is ₹621957, payable in monthly installments of ₹32474.",Premium & Payment Terms
+"The total annual premium is ₹135017, payable in monthly installments of ₹30931.",Premium & Payment Terms
+Non-payment of premium within 87 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 21 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹257123, payable in annual installments of ₹18453.",Premium & Payment Terms
+"Premium: ₹920458 annually, with option for monthly payments of ₹3609.",Premium & Payment Terms
+Non-payment of premium within 19 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 12 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹206071 annually, with option for monthly payments of ₹2174.",Premium & Payment Terms
+"The total annual premium is ₹860989, payable in annual installments of ₹13958.",Premium & Payment Terms
+"Premium: ₹10620 annually, with option for monthly payments of ₹4221.",Premium & Payment Terms
+Non-payment of premium within 62 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹689397 annually, with option for monthly payments of ₹4510.",Premium & Payment Terms
+"Premium: ₹203743 annually, with option for monthly payments of ₹616.",Premium & Payment Terms
+"Premium: ₹677218 annually, with option for monthly payments of ₹3127.",Premium & Payment Terms
+"The total annual premium is ₹605159, payable in annual installments of ₹48294.",Premium & Payment Terms
+"The total annual premium is ₹486877, payable in monthly installments of ₹27402.",Premium & Payment Terms
+Non-payment of premium within 52 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹346354, payable in annual installments of ₹5916.",Premium & Payment Terms
+"The total annual premium is ₹18424, payable in quarterly installments of ₹33718.",Premium & Payment Terms
+"The total annual premium is ₹433614, payable in quarterly installments of ₹8821.",Premium & Payment Terms
+"The total annual premium is ₹202958, payable in quarterly installments of ₹33220.",Premium & Payment Terms
+Non-payment of premium within 76 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹466169, payable in monthly installments of ₹8180.",Premium & Payment Terms
+Non-payment of premium within 42 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹146702 annually, with option for monthly payments of ₹4272.",Premium & Payment Terms
+"Premium: ₹495149 annually, with option for monthly payments of ₹4115.",Premium & Payment Terms
+Non-payment of premium within 35 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹850315, payable in monthly installments of ₹12333.",Premium & Payment Terms
+"The total annual premium is ₹583218, payable in quarterly installments of ₹14166.",Premium & Payment Terms
+"The total annual premium is ₹397429, payable in quarterly installments of ₹2183.",Premium & Payment Terms
+Non-payment of premium within 34 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 50 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 44 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹275348, payable in quarterly installments of ₹30952.",Premium & Payment Terms
+Non-payment of premium within 80 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹801369 annually, with option for monthly payments of ₹4378.",Premium & Payment Terms
+Non-payment of premium within 32 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹567372, payable in quarterly installments of ₹27118.",Premium & Payment Terms
+"The total annual premium is ₹241449, payable in monthly installments of ₹9866.",Premium & Payment Terms
+"The total annual premium is ₹69692, payable in quarterly installments of ₹2543.",Premium & Payment Terms
+"The total annual premium is ₹945307, payable in quarterly installments of ₹32270.",Premium & Payment Terms
+"The total annual premium is ₹748827, payable in annual installments of ₹15400.",Premium & Payment Terms
+Non-payment of premium within 45 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹297455 annually, with option for monthly payments of ₹1369.",Premium & Payment Terms
+"Premium: ₹937785 annually, with option for monthly payments of ₹4935.",Premium & Payment Terms
+"The total annual premium is ₹121209, payable in monthly installments of ₹29768.",Premium & Payment Terms
+"The total annual premium is ₹240219, payable in monthly installments of ₹20777.",Premium & Payment Terms
+Non-payment of premium within 83 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹809323 annually, with option for monthly payments of ₹1389.",Premium & Payment Terms
+"Premium: ₹61816 annually, with option for monthly payments of ₹3968.",Premium & Payment Terms
+Non-payment of premium within 87 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹304495 annually, with option for monthly payments of ₹2034.",Premium & Payment Terms
+"Premium: ₹737407 annually, with option for monthly payments of ₹4425.",Premium & Payment Terms
+Non-payment of premium within 54 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹998488 annually, with option for monthly payments of ₹1452.",Premium & Payment Terms
+Non-payment of premium within 62 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹326330 annually, with option for monthly payments of ₹1516.",Premium & Payment Terms
+Non-payment of premium within 38 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹650495 annually, with option for monthly payments of ₹2820.",Premium & Payment Terms
+Non-payment of premium within 45 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 86 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 33 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹25648, payable in quarterly installments of ₹33707.",Premium & Payment Terms
+"The total annual premium is ₹897853, payable in monthly installments of ₹8307.",Premium & Payment Terms
+"The total annual premium is ₹638640, payable in monthly installments of ₹34272.",Premium & Payment Terms
+Non-payment of premium within 71 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹598746 annually, with option for monthly payments of ₹2100.",Premium & Payment Terms
+"Premium: ₹707514 annually, with option for monthly payments of ₹4578.",Premium & Payment Terms
+Non-payment of premium within 69 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 10 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 85 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 37 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹324497 annually, with option for monthly payments of ₹3329.",Premium & Payment Terms
+"The total annual premium is ₹757629, payable in monthly installments of ₹24410.",Premium & Payment Terms
+"Premium: ₹424002 annually, with option for monthly payments of ₹2907.",Premium & Payment Terms
+"The total annual premium is ₹617839, payable in annual installments of ₹45838.",Premium & Payment Terms
+"The total annual premium is ₹277386, payable in quarterly installments of ₹46658.",Premium & Payment Terms
+Non-payment of premium within 41 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹137532, payable in monthly installments of ₹9050.",Premium & Payment Terms
+"Premium: ₹293352 annually, with option for monthly payments of ₹3673.",Premium & Payment Terms
+"Premium: ₹913163 annually, with option for monthly payments of ₹1700.",Premium & Payment Terms
+Non-payment of premium within 53 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹375348, payable in quarterly installments of ₹48691.",Premium & Payment Terms
+Non-payment of premium within 65 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹863276, payable in annual installments of ₹32140.",Premium & Payment Terms
+Non-payment of premium within 84 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹758674 annually, with option for monthly payments of ₹3844.",Premium & Payment Terms
+"Premium: ₹275980 annually, with option for monthly payments of ₹4431.",Premium & Payment Terms
+"The total annual premium is ₹17674, payable in monthly installments of ₹2793.",Premium & Payment Terms
+"The total annual premium is ₹575865, payable in quarterly installments of ₹44998.",Premium & Payment Terms
+"The total annual premium is ₹656208, payable in quarterly installments of ₹33767.",Premium & Payment Terms
+Non-payment of premium within 89 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 73 days will result in automatic policy lapse.,Premium & Payment Terms
+Non-payment of premium within 18 days will result in automatic policy lapse.,Premium & Payment Terms
+"Premium: ₹35228 annually, with option for monthly payments of ₹2536.",Premium & Payment Terms
+"The total annual premium is ₹843890, payable in annual installments of ₹37651.",Premium & Payment Terms
+"The total annual premium is ₹496254, payable in quarterly installments of ₹23103.",Premium & Payment Terms
+"Premium: ₹368492 annually, with option for monthly payments of ₹1337.",Premium & Payment Terms
+Non-payment of premium within 49 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹929628, payable in quarterly installments of ₹10801.",Premium & Payment Terms
+"The total annual premium is ₹393288, payable in annual installments of ₹34725.",Premium & Payment Terms
+Non-payment of premium within 62 days will result in automatic policy lapse.,Premium & Payment Terms
+"The total annual premium is ₹857122, payable in annual installments of ₹49676.",Premium & Payment Terms
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹850522 per person, ₹2101004 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹381311 per person, ₹2299559 per accident.",Coverage Details
+"Liability Coverage: ₹1027768 per person, ₹1417808 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹104696 per person, ₹773148 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1884987 per person, ₹4194364 per accident.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹622505 per person, ₹3511431 per accident.",Coverage Details
+"Liability Coverage: ₹787315 per person, ₹923584 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1127742 per person, ₹1112960 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹733476 per person, ₹3258776 per accident.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹196742 per person, ₹3747347 per accident.",Coverage Details
+"Liability Coverage: ₹911316 per person, ₹3414175 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹104000 per person, ₹3143558 per accident.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Liability Coverage: ₹1649158 per person, ₹2497829 per accident.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹1234626 per person, ₹376301 per accident.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1430364 per person, ₹1798480 per accident.",Coverage Details
+"Liability Coverage: ₹1828528 per person, ₹183931 per accident.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹65351 per person, ₹887190 per accident.",Coverage Details
+"Liability Coverage: ₹1435598 per person, ₹104051 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1375439 per person, ₹3496861 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1201776 per person, ₹865471 per accident.",Coverage Details
+"Liability Coverage: ₹1549916 per person, ₹3882277 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹304662 per person, ₹4548547 per accident.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1110856 per person, ₹2901192 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1828462 per person, ₹3469715 per accident.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Liability Coverage: ₹604159 per person, ₹2524976 per accident.",Coverage Details
+"Liability Coverage: ₹1035709 per person, ₹4889854 per accident.",Coverage Details
+"Liability Coverage: ₹533107 per person, ₹1745820 per accident.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹1668360 per person, ₹4295364 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹1254173 per person, ₹4117108 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1153628 per person, ₹1516201 per accident.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Liability Coverage: ₹1837542 per person, ₹4058589 per accident.",Coverage Details
+"Liability Coverage: ₹397807 per person, ₹1668609 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1215375 per person, ₹1958570 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹742957 per person, ₹389546 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹873626 per person, ₹1916372 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1745772 per person, ₹2075012 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹980283 per person, ₹2050318 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹194797 per person, ₹1236083 per accident.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹1230453 per person, ₹1651485 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹273191 per person, ₹1603126 per accident.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹677240 per person, ₹1228867 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Liability Coverage: ₹252804 per person, ₹1188036 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1950396 per person, ₹1222499 per accident.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹121761 per person, ₹2457678 per accident.",Coverage Details
+"Liability Coverage: ₹683176 per person, ₹4469655 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1325754 per person, ₹2858218 per accident.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"Liability Coverage: ₹535613 per person, ₹3085672 per accident.",Coverage Details
+"Liability Coverage: ₹855810 per person, ₹726109 per accident.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1839159 per person, ₹330389 per accident.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"This policy provides coverage for theft, storm, flood.",Coverage Details
+"Liability Coverage: ₹584630 per person, ₹2955509 per accident.",Coverage Details
+"Liability Coverage: ₹558835 per person, ₹1174759 per accident.",Coverage Details
+"Liability Coverage: ₹212602 per person, ₹1557677 per accident.",Coverage Details
+"Liability Coverage: ₹660282 per person, ₹1495569 per accident.",Coverage Details
+"Liability Coverage: ₹1022858 per person, ₹4652014 per accident.",Coverage Details
+"Liability Coverage: ₹453422 per person, ₹2093459 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹132304 per person, ₹1602870 per accident.",Coverage Details
+"Liability Coverage: ₹1805046 per person, ₹519871 per accident.",Coverage Details
+"Liability Coverage: ₹1712254 per person, ₹181979 per accident.",Coverage Details
+"Liability Coverage: ₹1425397 per person, ₹3211949 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"Liability Coverage: ₹1595019 per person, ₹4576812 per accident.",Coverage Details
+"Medical expenses, lost wages, and rehabilitation costs are covered up to policy limits.",Coverage Details
+"This policy provides coverage for fire, lightning, explosion.",Coverage Details
+"This policy provides coverage for riot, vandalism.",Coverage Details
+"Liability Coverage: ₹1670928 per person, ₹485025 per accident.",Coverage Details
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Excluded: driving under influence.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Excluded: racing.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Excluded: driving under influence.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Excluded: racing.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: driving under influence.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Excluded: racing.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: driving under influence.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Excluded: driving under influence.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Excluded: racing.,Exclusions
+Excluded: racing.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: racing.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Excluded: racing.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Excluded: racing.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Excluded: driving under influence.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Excluded: driving under influence.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Excluded: racing.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+Excluded: driving under influence.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: racing.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: racing.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Excluded: racing.,Exclusions
+Excluded: driving under influence.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: racing.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Excluded: driving under influence.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Excluded: racing.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+This policy does not cover loss caused by war.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Excluded: racing.,Exclusions
+Excluded: driving under influence.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+This policy does not cover loss caused by earthquake.,Exclusions
+This policy does not cover loss caused by nuclear hazard.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: driving under influence.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Excluded: racing.,Exclusions
+This policy does not cover loss caused by flood.,Exclusions
+Excluded: unlicensed drivers.,Exclusions
+Not covered: cosmetic procedures.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+Not covered: pre-existing medical conditions.,Exclusions
+"In the event of loss, notify the Company within 72 hours and file within 42 days.",Claims Process & Settlement
+Processing time: 76 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Processing time: 72 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 23 days.",Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 35 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 63 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 74 days.",Claims Process & Settlement
+Processing time: 53 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 43 days.",Claims Process & Settlement
+Processing time: 72 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 45 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 73 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on cash value.,Claims Process & Settlement
+Processing time: 70 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 11 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 15 days.",Claims Process & Settlement
+Processing time: 22 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 77 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 15 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 52 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 21 days.",Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Processing time: 83 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on cash value.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on cash value.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 48 days.",Claims Process & Settlement
+Processing time: 80 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 82 days.",Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Processing time: 13 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 86 days.",Claims Process & Settlement
+Processing time: 70 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 38 days.",Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on cash value.,Claims Process & Settlement
+Processing time: 88 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 72 days.",Claims Process & Settlement
+Processing time: 86 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 56 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 82 days.",Claims Process & Settlement
+Processing time: 46 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 72 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 71 days.",Claims Process & Settlement
+Processing time: 44 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 57 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 85 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on replacement cost.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 78 days.",Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 34 days.",Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on cash value.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 75 days.",Claims Process & Settlement
+Processing time: 32 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 46 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 75 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on cash value.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 49 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 73 days.",Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 56 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 73 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 71 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 18 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 51 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 16 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 18 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 30 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 72 days.",Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on cash value.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 13 days.",Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on cash value.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 87 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 54 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 38 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 41 days.",Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on cash value.,Claims Process & Settlement
+Processing time: 49 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 87 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 81 days.",Claims Process & Settlement
+Processing time: 17 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 44 days.",Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on cash value.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 13 days.",Claims Process & Settlement
+Processing time: 81 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on cash value.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on cash value.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 48 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 60 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 20 days.",Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on replacement cost.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 28 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 82 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 28 days.",Claims Process & Settlement
+Processing time: 20 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 68 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 57 days.",Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Processing time: 77 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 16 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on cash value.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on cash value.,Claims Process & Settlement
+Processing time: 88 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 46 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 19 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 83 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 13 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 39 days.",Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on cash value.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on cash value.,Claims Process & Settlement
+Processing time: 85 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on cash value.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on cash value.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 72 days.",Claims Process & Settlement
+Processing time: 21 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 52 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 36 days.",Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 21 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 50 days.",Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on cash value.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 26 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 39 days.",Claims Process & Settlement
+Processing time: 11 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 46 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 21 days.",Claims Process & Settlement
+Processing time: 28 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 54 days from receipt of complete documentation.,Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 55 days.",Claims Process & Settlement
+Processing time: 77 days from receipt of complete documentation.,Claims Process & Settlement
+Processing time: 22 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+Processing time: 85 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 46 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on repair or replacement.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 58 days.",Claims Process & Settlement
+Claims must be reported within 24 hours. Settlement based on cash value.,Claims Process & Settlement
+"In the event of loss, notify the Company within 72 hours and file within 65 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 48 hours and file within 69 days.",Claims Process & Settlement
+"In the event of loss, notify the Company within 24 hours and file within 17 days.",Claims Process & Settlement
+Processing time: 83 days from receipt of complete documentation.,Claims Process & Settlement
+Claims must be reported within 48 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Claims must be reported within 72 hours. Settlement based on replacement cost.,Claims Process & Settlement
+Processing time: 80 days from receipt of complete documentation.,Claims Process & Settlement
+Policy term: 10 months. Automatic renewal unless 36 days notice given.,Termination & Renewal
+Policy term: 21 months. Automatic renewal unless 12 days notice given.,Termination & Renewal
+Policy term: 13 months. Automatic renewal unless 80 days notice given.,Termination & Renewal
+Policy may be cancelled with 37 days written notice for misrepresentation.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy may be cancelled with 60 days written notice for non-payment.,Termination & Renewal
+Policy term: 3 months. Automatic renewal unless 39 days notice given.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy may be cancelled with 86 days written notice for fraud.,Termination & Renewal
+Policy may be cancelled with 57 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 86 days written notice for fraud.,Termination & Renewal
+Policy may be cancelled with 11 days written notice for misrepresentation.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy term: 20 months. Automatic renewal unless 85 days notice given.,Termination & Renewal
+Policy term: 8 months. Automatic renewal unless 53 days notice given.,Termination & Renewal
+Policy term: 17 months. Automatic renewal unless 23 days notice given.,Termination & Renewal
+Policy term: 10 months. Automatic renewal unless 10 days notice given.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy term: 15 months. Automatic renewal unless 33 days notice given.,Termination & Renewal
+Policy may be cancelled with 82 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 45 days written notice for misrepresentation.,Termination & Renewal
+Policy term: 9 months. Automatic renewal unless 23 days notice given.,Termination & Renewal
+Policy term: 13 months. Automatic renewal unless 58 days notice given.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy may be cancelled with 35 days written notice for non-payment.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy may be cancelled with 68 days written notice for non-payment.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy term: 17 months. Automatic renewal unless 65 days notice given.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy may be cancelled with 82 days written notice for fraud.,Termination & Renewal
+Policy term: 16 months. Automatic renewal unless 12 days notice given.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy term: 22 months. Automatic renewal unless 57 days notice given.,Termination & Renewal
+Policy may be cancelled with 29 days written notice for misrepresentation.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy may be cancelled with 88 days written notice for misrepresentation.,Termination & Renewal
+Policy term: 9 months. Automatic renewal unless 26 days notice given.,Termination & Renewal
+Policy term: 19 months. Automatic renewal unless 72 days notice given.,Termination & Renewal
+Policy may be cancelled with 56 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 71 days written notice for non-payment.,Termination & Renewal
+Policy may be cancelled with 63 days written notice for misrepresentation.,Termination & Renewal
+Policy term: 24 months. Automatic renewal unless 55 days notice given.,Termination & Renewal
+Policy term: 23 months. Automatic renewal unless 66 days notice given.,Termination & Renewal
+Policy term: 15 months. Automatic renewal unless 74 days notice given.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy may be cancelled with 70 days written notice for non-payment.,Termination & Renewal
+Policy term: 21 months. Automatic renewal unless 75 days notice given.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy may be cancelled with 22 days written notice for misrepresentation.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy term: 23 months. Automatic renewal unless 22 days notice given.,Termination & Renewal
+Policy may be cancelled with 20 days written notice for non-payment.,Termination & Renewal
+Policy may be cancelled with 17 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 12 days written notice for misrepresentation.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy term: 12 months. Automatic renewal unless 30 days notice given.,Termination & Renewal
+Policy term: 19 months. Automatic renewal unless 38 days notice given.,Termination & Renewal
+Policy may be cancelled with 55 days written notice for misrepresentation.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy may be cancelled with 73 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 65 days written notice for fraud.,Termination & Renewal
+Policy term: 18 months. Automatic renewal unless 60 days notice given.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy may be cancelled with 61 days written notice for fraud.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy term: 21 months. Automatic renewal unless 80 days notice given.,Termination & Renewal
+Policy term: 19 months. Automatic renewal unless 66 days notice given.,Termination & Renewal
+Policy term: 6 months. Automatic renewal unless 57 days notice given.,Termination & Renewal
+Policy may be cancelled with 53 days written notice for fraud.,Termination & Renewal
+Policy term: 12 months. Automatic renewal unless 43 days notice given.,Termination & Renewal
+Policy term: 8 months. Automatic renewal unless 75 days notice given.,Termination & Renewal
+Policy term: 4 months. Automatic renewal unless 46 days notice given.,Termination & Renewal
+Policy may be cancelled with 76 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 31 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 23 days written notice for fraud.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy may be cancelled with 72 days written notice for misrepresentation.,Termination & Renewal
+Policy term: 15 months. Automatic renewal unless 86 days notice given.,Termination & Renewal
+Policy may be cancelled with 49 days written notice for non-payment.,Termination & Renewal
+Policy term: 16 months. Automatic renewal unless 62 days notice given.,Termination & Renewal
+Policy term: 14 months. Automatic renewal unless 88 days notice given.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy term: 12 months. Automatic renewal unless 19 days notice given.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy may be cancelled with 13 days written notice for misrepresentation.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy may be cancelled with 13 days written notice for fraud.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy may be cancelled with 15 days written notice for non-payment.,Termination & Renewal
+Policy term: 5 months. Automatic renewal unless 24 days notice given.,Termination & Renewal
+Policy term: 21 months. Automatic renewal unless 30 days notice given.,Termination & Renewal
+Policy term: 14 months. Automatic renewal unless 39 days notice given.,Termination & Renewal
+Policy term: 18 months. Automatic renewal unless 40 days notice given.,Termination & Renewal
+Policy may be cancelled with 49 days written notice for misrepresentation.,Termination & Renewal
+Policy term: 23 months. Automatic renewal unless 21 days notice given.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy term: 5 months. Automatic renewal unless 78 days notice given.,Termination & Renewal
+Policy may be cancelled with 32 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 81 days written notice for fraud.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy may be cancelled with 17 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 83 days written notice for fraud.,Termination & Renewal
+Policy may be cancelled with 48 days written notice for non-payment.,Termination & Renewal
+Policy may be cancelled with 57 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 23 days written notice for non-payment.,Termination & Renewal
+Policy term: 22 months. Automatic renewal unless 23 days notice given.,Termination & Renewal
+Policy may be cancelled with 75 days written notice for non-payment.,Termination & Renewal
+Policy term: 10 months. Automatic renewal unless 88 days notice given.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy may be cancelled with 55 days written notice for fraud.,Termination & Renewal
+Policy term: 23 months. Automatic renewal unless 41 days notice given.,Termination & Renewal
+Policy term: 14 months. Automatic renewal unless 53 days notice given.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy term: 19 months. Automatic renewal unless 40 days notice given.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy term: 11 months. Automatic renewal unless 85 days notice given.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy may be cancelled with 64 days written notice for non-payment.,Termination & Renewal
+Termination effective immediately upon misrepresentation.,Termination & Renewal
+Policy may be cancelled with 86 days written notice for non-payment.,Termination & Renewal
+Policy may be cancelled with 89 days written notice for fraud.,Termination & Renewal
+Policy may be cancelled with 46 days written notice for misrepresentation.,Termination & Renewal
+Policy may be cancelled with 59 days written notice for fraud.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy may be cancelled with 69 days written notice for fraud.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy may be cancelled with 54 days written notice for non-payment.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy may be cancelled with 26 days written notice for misrepresentation.,Termination & Renewal
+Policy term: 15 months. Automatic renewal unless 85 days notice given.,Termination & Renewal
+Policy term: 15 months. Automatic renewal unless 86 days notice given.,Termination & Renewal
+Policy may be cancelled with 17 days written notice for misrepresentation.,Termination & Renewal
+Policy term: 9 months. Automatic renewal unless 12 days notice given.,Termination & Renewal
+Policy term: 12 months. Automatic renewal unless 29 days notice given.,Termination & Renewal
+Policy term: 22 months. Automatic renewal unless 83 days notice given.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy term: 23 months. Automatic renewal unless 28 days notice given.,Termination & Renewal
+Policy may be cancelled with 79 days written notice for misrepresentation.,Termination & Renewal
+Policy term: 8 months. Automatic renewal unless 78 days notice given.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy term: 11 months. Automatic renewal unless 70 days notice given.,Termination & Renewal
+Policy term: 7 months. Automatic renewal unless 81 days notice given.,Termination & Renewal
+Policy term: 3 months. Automatic renewal unless 19 days notice given.,Termination & Renewal
+Policy may be cancelled with 39 days written notice for fraud.,Termination & Renewal
+Policy may be cancelled with 31 days written notice for fraud.,Termination & Renewal
+Termination effective immediately upon non-payment.,Termination & Renewal
+Policy term: 20 months. Automatic renewal unless 33 days notice given.,Termination & Renewal
+Policy term: 23 months. Automatic renewal unless 62 days notice given.,Termination & Renewal
+Policy may be cancelled with 82 days written notice for misrepresentation.,Termination & Renewal
+Termination effective immediately upon fraud.,Termination & Renewal
+Policy term: 15 months. Automatic renewal unless 74 days notice given.,Termination & Renewal
+Policy may be cancelled with 75 days written notice for non-payment.,Termination & Renewal
+'Bodily Injury' means the house where you live.,Definitions
+'Bodily Injury' refers to physical injury.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Bodily Injury' shall mean physical injury.,Definitions
+'Dwelling' means the house where you live.,Definitions
+'Bodily Injury' means damage exceeding 75% value.,Definitions
+'Bodily Injury' shall mean the house where you live.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' refers to damage exceeding 75% value.,Definitions
+'Total Loss' means damage exceeding 75% value.,Definitions
+'Dwelling' refers to physical injury.,Definitions
+'Total Loss' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to physical injury.,Definitions
+'Dwelling' refers to the house where you live.,Definitions
+'Bodily Injury' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' means the house where you live.,Definitions
+'Dwelling' means physical injury.,Definitions
+'Total Loss' refers to the house where you live.,Definitions
+'Bodily Injury' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' shall mean physical injury.,Definitions
+'Bodily Injury' refers to physical injury.,Definitions
+'Total Loss' refers to the house where you live.,Definitions
+'Total Loss' shall mean the house where you live.,Definitions
+'Dwelling' means damage exceeding 75% value.,Definitions
+'Dwelling' refers to physical injury.,Definitions
+'Bodily Injury' shall mean the house where you live.,Definitions
+'Bodily Injury' means physical injury.,Definitions
+'Bodily Injury' refers to physical injury.,Definitions
+'Total Loss' refers to the house where you live.,Definitions
+'Dwelling' shall mean the house where you live.,Definitions
+'Total Loss' refers to physical injury.,Definitions
+'Total Loss' means physical injury.,Definitions
+'Dwelling' shall mean physical injury.,Definitions
+'Total Loss' means the house where you live.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Dwelling' refers to physical injury.,Definitions
+'Bodily Injury' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' shall mean the house where you live.,Definitions
+'Dwelling' shall mean the house where you live.,Definitions
+'Dwelling' means physical injury.,Definitions
+'Dwelling' refers to the house where you live.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to damage exceeding 75% value.,Definitions
+'Total Loss' refers to the house where you live.,Definitions
+'Bodily Injury' means damage exceeding 75% value.,Definitions
+'Total Loss' means damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' means damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Dwelling' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' shall mean physical injury.,Definitions
+'Bodily Injury' shall mean physical injury.,Definitions
+'Total Loss' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' shall mean physical injury.,Definitions
+'Total Loss' means damage exceeding 75% value.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' means physical injury.,Definitions
+'Bodily Injury' means physical injury.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Total Loss' means the house where you live.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Total Loss' shall mean the house where you live.,Definitions
+'Total Loss' means physical injury.,Definitions
+'Dwelling' refers to the house where you live.,Definitions
+'Bodily Injury' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' means damage exceeding 75% value.,Definitions
+'Dwelling' shall mean the house where you live.,Definitions
+'Total Loss' shall mean the house where you live.,Definitions
+'Dwelling' refers to the house where you live.,Definitions
+'Bodily Injury' shall mean damage exceeding 75% value.,Definitions
+'Total Loss' refers to physical injury.,Definitions
+'Total Loss' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to physical injury.,Definitions
+'Dwelling' means physical injury.,Definitions
+'Total Loss' shall mean the house where you live.,Definitions
+'Total Loss' refers to the house where you live.,Definitions
+'Dwelling' refers to the house where you live.,Definitions
+'Bodily Injury' shall mean the house where you live.,Definitions
+'Dwelling' means the house where you live.,Definitions
+'Bodily Injury' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to damage exceeding 75% value.,Definitions
+'Dwelling' shall mean physical injury.,Definitions
+'Dwelling' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' means physical injury.,Definitions
+'Bodily Injury' refers to physical injury.,Definitions
+'Bodily Injury' refers to physical injury.,Definitions
+'Dwelling' refers to physical injury.,Definitions
+'Bodily Injury' means damage exceeding 75% value.,Definitions
+'Total Loss' refers to damage exceeding 75% value.,Definitions
+'Total Loss' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' means physical injury.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' means physical injury.,Definitions
+'Total Loss' means damage exceeding 75% value.,Definitions
+'Total Loss' refers to damage exceeding 75% value.,Definitions
+'Total Loss' means the house where you live.,Definitions
+'Dwelling' means physical injury.,Definitions
+'Dwelling' shall mean physical injury.,Definitions
+'Dwelling' refers to the house where you live.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Total Loss' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' means physical injury.,Definitions
+'Dwelling' means the house where you live.,Definitions
+'Dwelling' means physical injury.,Definitions
+'Total Loss' shall mean damage exceeding 75% value.,Definitions
+'Total Loss' refers to the house where you live.,Definitions
+'Total Loss' means the house where you live.,Definitions
+'Total Loss' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Total Loss' means the house where you live.,Definitions
+'Total Loss' refers to physical injury.,Definitions
+'Bodily Injury' refers to damage exceeding 75% value.,Definitions
+'Dwelling' refers to the house where you live.,Definitions
+'Bodily Injury' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' means the house where you live.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Dwelling' means the house where you live.,Definitions
+'Total Loss' refers to physical injury.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Total Loss' means the house where you live.,Definitions
+'Bodily Injury' means physical injury.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' shall mean the house where you live.,Definitions
+'Dwelling' refers to the house where you live.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Bodily Injury' means damage exceeding 75% value.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Bodily Injury' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' refers to damage exceeding 75% value.,Definitions
+'Total Loss' means physical injury.,Definitions
+'Dwelling' shall mean physical injury.,Definitions
+'Total Loss' means the house where you live.,Definitions
+'Bodily Injury' shall mean physical injury.,Definitions
+'Dwelling' means damage exceeding 75% value.,Definitions
+'Bodily Injury' means damage exceeding 75% value.,Definitions
+'Total Loss' shall mean damage exceeding 75% value.,Definitions
+'Total Loss' refers to damage exceeding 75% value.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Dwelling' means damage exceeding 75% value.,Definitions
+'Bodily Injury' means physical injury.,Definitions
+'Total Loss' refers to the house where you live.,Definitions
+'Dwelling' shall mean damage exceeding 75% value.,Definitions
+'Dwelling' means damage exceeding 75% value.,Definitions
+'Dwelling' shall mean the house where you live.,Definitions
+'Bodily Injury' means the house where you live.,Definitions
+'Dwelling' means the house where you live.,Definitions
+'Dwelling' means the house where you live.,Definitions
+'Total Loss' means the house where you live.,Definitions
+'Bodily Injury' refers to the house where you live.,Definitions
+'Dwelling' shall mean the house where you live.,Definitions
+'Total Loss' shall mean the house where you live.,Definitions
+'Total Loss' means damage exceeding 75% value.,Definitions
+'Total Loss' refers to damage exceeding 75% value.,Definitions
+'Total Loss' shall mean physical injury.,Definitions
+'Total Loss' means physical injury.,Definitions
+'Bodily Injury' shall mean physical injury.,Definitions
+'Bodily Injury' shall mean physical injury.,Definitions
+'Total Loss' refers to physical injury.,Definitions
+'Dwelling' shall mean physical injury.,Definitions
+'Dwelling' shall mean physical injury.,Definitions
+'Bodily Injury' shall mean the house where you live.,Definitions
+'Dwelling' means damage exceeding 75% value.,Definitions
+Insured must maintain the property.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Business premises must be equipped with CCTV cameras.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must all statements are true.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+Business premises must be equipped with fire alarms.,Conditions of the Insured
+The insured warrants that: all statements are true.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+Business premises must be equipped with security systems.,Conditions of the Insured
+The insured warrants that: maintain the property.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+The insured warrants that: comply with laws.,Conditions of the Insured
+Insured must comply with laws.,Conditions of the Insured
+Insured must maintain the property.,Conditions of the Insured
+The Company's total liability shall not exceed: ₹424507 for fine arts.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹635123 for cash.,Limitations & Liability Caps
+Maximum liability per accident: ₹456165.,Limitations & Liability Caps
+Coverage limited to 16 months. Daily limit: ₹877141.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹977341 for fine arts.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹924136 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹226981.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹186399 for jewelry.,Limitations & Liability Caps
+Coverage limited to 22 months. Daily limit: ₹805716.,Limitations & Liability Caps
+Coverage limited to 10 months. Daily limit: ₹138486.,Limitations & Liability Caps
+Coverage limited to 12 months. Daily limit: ₹913119.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹235157 for jewelry.,Limitations & Liability Caps
+Coverage limited to 23 months. Daily limit: ₹974780.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹259551 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹908538.,Limitations & Liability Caps
+Maximum liability per accident: ₹304977.,Limitations & Liability Caps
+Coverage limited to 19 months. Daily limit: ₹429768.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹326964 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹567513.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹366448 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹36668.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹501203 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹112506.,Limitations & Liability Caps
+Maximum liability per accident: ₹496428.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹903710 for cash.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹99751 for cash.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹964079 for jewelry.,Limitations & Liability Caps
+Coverage limited to 11 months. Daily limit: ₹673639.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹259870 for fine arts.,Limitations & Liability Caps
+Maximum liability per accident: ₹895948.,Limitations & Liability Caps
+Maximum liability per accident: ₹439276.,Limitations & Liability Caps
+Maximum liability per accident: ₹544974.,Limitations & Liability Caps
+Coverage limited to 13 months. Daily limit: ₹664317.,Limitations & Liability Caps
+Maximum liability per accident: ₹144125.,Limitations & Liability Caps
+Coverage limited to 8 months. Daily limit: ₹773166.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹972590 for cash.,Limitations & Liability Caps
+Maximum liability per accident: ₹806023.,Limitations & Liability Caps
+Maximum liability per accident: ₹447271.,Limitations & Liability Caps
+Coverage limited to 15 months. Daily limit: ₹721254.,Limitations & Liability Caps
+Maximum liability per accident: ₹760260.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹607098 for fine arts.,Limitations & Liability Caps
+Maximum liability per accident: ₹682309.,Limitations & Liability Caps
+Coverage limited to 22 months. Daily limit: ₹82835.,Limitations & Liability Caps
+Maximum liability per accident: ₹426251.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹944456 for jewelry.,Limitations & Liability Caps
+Coverage limited to 11 months. Daily limit: ₹703180.,Limitations & Liability Caps
+Coverage limited to 9 months. Daily limit: ₹374855.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹623303 for jewelry.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹747779 for jewelry.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹744771 for cash.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹632356 for jewelry.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹920226 for jewelry.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹432005 for jewelry.,Limitations & Liability Caps
+Coverage limited to 16 months. Daily limit: ₹114419.,Limitations & Liability Caps
+Maximum liability per accident: ₹362494.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹956585 for fine arts.,Limitations & Liability Caps
+Maximum liability per accident: ₹935541.,Limitations & Liability Caps
+Maximum liability per accident: ₹476955.,Limitations & Liability Caps
+Coverage limited to 20 months. Daily limit: ₹772407.,Limitations & Liability Caps
+Coverage limited to 17 months. Daily limit: ₹217877.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹880066 for fine arts.,Limitations & Liability Caps
+Coverage limited to 10 months. Daily limit: ₹654488.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹718994 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹746050.,Limitations & Liability Caps
+Maximum liability per accident: ₹621174.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹578125 for cash.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹269848 for cash.,Limitations & Liability Caps
+Maximum liability per accident: ₹116019.,Limitations & Liability Caps
+Maximum liability per accident: ₹75137.,Limitations & Liability Caps
+Maximum liability per accident: ₹600855.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹64201 for jewelry.,Limitations & Liability Caps
+Coverage limited to 12 months. Daily limit: ₹526217.,Limitations & Liability Caps
+Maximum liability per accident: ₹834393.,Limitations & Liability Caps
+Maximum liability per accident: ₹504929.,Limitations & Liability Caps
+Maximum liability per accident: ₹147754.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹123503 for cash.,Limitations & Liability Caps
+Maximum liability per accident: ₹688701.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹236600 for fine arts.,Limitations & Liability Caps
+Coverage limited to 16 months. Daily limit: ₹732315.,Limitations & Liability Caps
+Coverage limited to 12 months. Daily limit: ₹295886.,Limitations & Liability Caps
+Maximum liability per accident: ₹624061.,Limitations & Liability Caps
+Coverage limited to 5 months. Daily limit: ₹693332.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹242450 for cash.,Limitations & Liability Caps
+Coverage limited to 21 months. Daily limit: ₹854909.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹355918 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹800657.,Limitations & Liability Caps
+Coverage limited to 23 months. Daily limit: ₹877606.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹310805 for jewelry.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹324584 for jewelry.,Limitations & Liability Caps
+Coverage limited to 23 months. Daily limit: ₹102673.,Limitations & Liability Caps
+Coverage limited to 18 months. Daily limit: ₹536133.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹659760 for fine arts.,Limitations & Liability Caps
+Coverage limited to 16 months. Daily limit: ₹378110.,Limitations & Liability Caps
+Maximum liability per accident: ₹900926.,Limitations & Liability Caps
+Coverage limited to 22 months. Daily limit: ₹68503.,Limitations & Liability Caps
+Coverage limited to 4 months. Daily limit: ₹116017.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹706791 for jewelry.,Limitations & Liability Caps
+Coverage limited to 14 months. Daily limit: ₹618782.,Limitations & Liability Caps
+Maximum liability per accident: ₹53262.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹394174 for fine arts.,Limitations & Liability Caps
+Maximum liability per accident: ₹916606.,Limitations & Liability Caps
+Maximum liability per accident: ₹586442.,Limitations & Liability Caps
+Maximum liability per accident: ₹833138.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹917467 for cash.,Limitations & Liability Caps
+Maximum liability per accident: ₹640229.,Limitations & Liability Caps
+Maximum liability per accident: ₹676976.,Limitations & Liability Caps
+Coverage limited to 7 months. Daily limit: ₹757233.,Limitations & Liability Caps
+Maximum liability per accident: ₹61407.,Limitations & Liability Caps
+Maximum liability per accident: ₹661821.,Limitations & Liability Caps
+Coverage limited to 10 months. Daily limit: ₹576254.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹141899 for jewelry.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹561218 for cash.,Limitations & Liability Caps
+Maximum liability per accident: ₹872098.,Limitations & Liability Caps
+Coverage limited to 6 months. Daily limit: ₹619549.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹237665 for jewelry.,Limitations & Liability Caps
+Coverage limited to 3 months. Daily limit: ₹533404.,Limitations & Liability Caps
+Coverage limited to 6 months. Daily limit: ₹888419.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹473453 for jewelry.,Limitations & Liability Caps
+Coverage limited to 17 months. Daily limit: ₹602562.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹907208 for cash.,Limitations & Liability Caps
+Coverage limited to 15 months. Daily limit: ₹368787.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹730322 for fine arts.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹579252 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹19839.,Limitations & Liability Caps
+Coverage limited to 19 months. Daily limit: ₹754815.,Limitations & Liability Caps
+Maximum liability per accident: ₹58090.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹852986 for cash.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹199411 for jewelry.,Limitations & Liability Caps
+Maximum liability per accident: ₹966062.,Limitations & Liability Caps
+Maximum liability per accident: ₹433832.,Limitations & Liability Caps
+Coverage limited to 6 months. Daily limit: ₹970193.,Limitations & Liability Caps
+Maximum liability per accident: ₹807644.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹647834 for jewelry.,Limitations & Liability Caps
+Coverage limited to 12 months. Daily limit: ₹690522.,Limitations & Liability Caps
+Coverage limited to 5 months. Daily limit: ₹231087.,Limitations & Liability Caps
+Maximum liability per accident: ₹938444.,Limitations & Liability Caps
+Maximum liability per accident: ₹741615.,Limitations & Liability Caps
+Coverage limited to 11 months. Daily limit: ₹84255.,Limitations & Liability Caps
+Maximum liability per accident: ₹906837.,Limitations & Liability Caps
+Maximum liability per accident: ₹826404.,Limitations & Liability Caps
+Maximum liability per accident: ₹418653.,Limitations & Liability Caps
+Maximum liability per accident: ₹408473.,Limitations & Liability Caps
+Coverage limited to 6 months. Daily limit: ₹553871.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹270199 for fine arts.,Limitations & Liability Caps
+Coverage limited to 17 months. Daily limit: ₹522842.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹302770 for cash.,Limitations & Liability Caps
+Maximum liability per accident: ₹309188.,Limitations & Liability Caps
+Maximum liability per accident: ₹392910.,Limitations & Liability Caps
+Maximum liability per accident: ₹887629.,Limitations & Liability Caps
+Maximum liability per accident: ₹556691.,Limitations & Liability Caps
+Coverage limited to 6 months. Daily limit: ₹613022.,Limitations & Liability Caps
+Maximum liability per accident: ₹332855.,Limitations & Liability Caps
+Maximum liability per accident: ₹531388.,Limitations & Liability Caps
+Coverage limited to 13 months. Daily limit: ₹598086.,Limitations & Liability Caps
+Coverage limited to 13 months. Daily limit: ₹389376.,Limitations & Liability Caps
+Maximum liability per accident: ₹216621.,Limitations & Liability Caps
+Maximum liability per accident: ₹739339.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹767844 for cash.,Limitations & Liability Caps
+Maximum liability per accident: ₹394193.,Limitations & Liability Caps
+Coverage limited to 21 months. Daily limit: ₹168015.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹611337 for jewelry.,Limitations & Liability Caps
+Coverage limited to 8 months. Daily limit: ₹599563.,Limitations & Liability Caps
+Coverage limited to 22 months. Daily limit: ₹365902.,Limitations & Liability Caps
+Maximum liability per accident: ₹37037.,Limitations & Liability Caps
+Coverage limited to 15 months. Daily limit: ₹575895.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹890201 for jewelry.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹719527 for cash.,Limitations & Liability Caps
+Coverage limited to 24 months. Daily limit: ₹131915.,Limitations & Liability Caps
+The Company's total liability shall not exceed: ₹476436 for cash.,Limitations & Liability Caps
+Coverage limited to 23 months. Daily limit: ₹914770.,Limitations & Liability Caps
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Disputes over ₹813367 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 11 days.",Dispute Resolution
+Disputes over ₹114761 subject to arbitration.,Dispute Resolution
+Disputes over ₹829399 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 60 days.",Dispute Resolution
+"Before litigation, parties must attempt mediation for 17 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 68 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 84 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 39 days.",Dispute Resolution
+Disputes over ₹871505 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 68 days.",Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 36 days.",Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 36 days.",Dispute Resolution
+Disputes over ₹155254 subject to arbitration.,Dispute Resolution
+Disputes over ₹140547 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Disputes over ₹251786 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 42 days.",Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 63 days.",Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Disputes over ₹445717 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹529375 subject to arbitration.,Dispute Resolution
+Disputes over ₹802297 subject to arbitration.,Dispute Resolution
+Disputes over ₹583412 subject to arbitration.,Dispute Resolution
+Disputes over ₹331650 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Disputes over ₹266779 subject to arbitration.,Dispute Resolution
+Disputes over ₹362017 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 30 days.",Dispute Resolution
+Disputes over ₹645186 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 75 days.",Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 62 days.",Dispute Resolution
+Disputes over ₹158606 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹373443 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹967983 subject to arbitration.,Dispute Resolution
+Disputes over ₹630022 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 22 days.",Dispute Resolution
+"Before litigation, parties must attempt mediation for 83 days.",Dispute Resolution
+Disputes over ₹885315 subject to arbitration.,Dispute Resolution
+Disputes over ₹717437 subject to arbitration.,Dispute Resolution
+Disputes over ₹293289 subject to arbitration.,Dispute Resolution
+Disputes over ₹839130 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 22 days.",Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 63 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 66 days.",Dispute Resolution
+Disputes over ₹278412 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 75 days.",Dispute Resolution
+Disputes over ₹646509 subject to arbitration.,Dispute Resolution
+Disputes over ₹502316 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 40 days.",Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 83 days.",Dispute Resolution
+"Before litigation, parties must attempt mediation for 21 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 40 days.",Dispute Resolution
+"Before litigation, parties must attempt mediation for 84 days.",Dispute Resolution
+Disputes over ₹866521 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 22 days.",Dispute Resolution
+"Before litigation, parties must attempt mediation for 45 days.",Dispute Resolution
+"Before litigation, parties must attempt negotiation for 50 days.",Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹859187 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Disputes over ₹657992 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 14 days.",Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 23 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 46 days.",Dispute Resolution
+Disputes over ₹387771 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 65 days.",Dispute Resolution
+Disputes over ₹346250 subject to arbitration.,Dispute Resolution
+Disputes over ₹465931 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 83 days.",Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 26 days.",Dispute Resolution
+Disputes over ₹107132 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Disputes over ₹468869 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 19 days.",Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 84 days.",Dispute Resolution
+"Before litigation, parties must attempt mediation for 51 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 41 days.",Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹996368 subject to arbitration.,Dispute Resolution
+Disputes over ₹506225 subject to arbitration.,Dispute Resolution
+Disputes over ₹484466 subject to arbitration.,Dispute Resolution
+Disputes over ₹723964 subject to arbitration.,Dispute Resolution
+Disputes over ₹336324 subject to arbitration.,Dispute Resolution
+Disputes over ₹441656 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹144876 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 79 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 47 days.",Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹409891 subject to arbitration.,Dispute Resolution
+Disputes over ₹852662 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 48 days.",Dispute Resolution
+Disputes over ₹330847 subject to arbitration.,Dispute Resolution
+Disputes over ₹935291 subject to arbitration.,Dispute Resolution
+Disputes over ₹513960 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Disputes over ₹997163 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 64 days.",Dispute Resolution
+Disputes over ₹69828 subject to arbitration.,Dispute Resolution
+Disputes over ₹161621 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 11 days.",Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 68 days.",Dispute Resolution
+"Before litigation, parties must attempt negotiation for 75 days.",Dispute Resolution
+"Before litigation, parties must attempt mediation for 46 days.",Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹440746 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 51 days.",Dispute Resolution
+Disputes over ₹997197 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 34 days.",Dispute Resolution
+"Before litigation, parties must attempt arbitration for 55 days.",Dispute Resolution
+Disputes over ₹314039 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt mediation for 78 days.",Dispute Resolution
+Disputes over ₹671004 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 29 days.",Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+Disputes over ₹893794 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Disputes over ₹812121 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Disputes over ₹217444 subject to arbitration.,Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Any dispute shall be submitted to mediation.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 36 days.",Dispute Resolution
+Disputes over ₹857351 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt negotiation for 17 days.",Dispute Resolution
+Any dispute shall be submitted to negotiation.,Dispute Resolution
+Any dispute shall be submitted to arbitration.,Dispute Resolution
+Disputes over ₹591086 subject to arbitration.,Dispute Resolution
+"Before litigation, parties must attempt arbitration for 27 days.",Dispute Resolution
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+Agreement governed by laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of India.,Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+Agreement governed by laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+Agreement governed by laws of India.,Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+Agreement governed by laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+Agreement governed by laws of India.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+Agreement governed by laws of India.,Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of India.,Governing Law
+Agreement governed by laws of India.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of India.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+Agreement governed by laws of India.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+Agreement governed by laws of India.,Governing Law
+Agreement governed by laws of India.,Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+Agreement governed by laws of Delhi.,Governing Law
+This policy shall be governed by the laws of India.,Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+Agreement governed by laws of India.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Delhi.,Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of Tamil Nadu.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Agreement governed by laws of Maharashtra.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+Agreement governed by laws of Tamil Nadu.,Governing Law
+This policy shall be governed by the laws of Maharashtra.,Governing Law
+"Federal law applies to interstate commerce, State law applies otherwise.",Governing Law
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by arbitration.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior agreements.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior representations.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Headings are for convenience only. Waiver must be in writing.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by mediation.,Miscellaneous
+Electronic signatures accepted. Notice requirements satisfied by negotiation.,Miscellaneous
+This policy constitutes the entire agreement and supersedes prior communications.,Miscellaneous
